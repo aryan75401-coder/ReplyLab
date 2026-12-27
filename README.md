@@ -20,7 +20,7 @@ Python 3.9+ builds index.html and prompts.json from build.py and template.html. 
 
 ## Resume
 ReplyLab | Python, JavaScript, Prompt Engineering
-- Built an AI-assisted support prompt evaluation tool with two prompt variants, ten synthetic tickets, structured JSON validation and five automated checks.
+- Built a support prompt evaluation tool with two prompt variants, ten synthetic tickets, structured JSON validation and five automated checks.
 - Designed cases for conflicting customer instructions, missing information, refund timelines and human escalation.
 
 ## Interview practice
